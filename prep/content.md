@@ -1,3 +1,4 @@
+
 # Content
 Topic: CSI (Crime Scene Investigator) 
 
@@ -65,6 +66,7 @@ https://geospatial.trimble.com/en/industries/public-safety-and-forensics/crime-s
 * Keeps track of the suspects spending and bank accounts 
 * Freezes credit/debit cards
 * Provides suspect location
+* #<img width="264" height="264" alt="can-you-make-it-like-modern-technology" src="https://github.com/user-attachments/assets/bf3b8b18-6198-4cdf-9089-b6af337b24b2" />
 #### An app that Locates evidence 
 * Low cost 
 * Able to use for personal purposes 
@@ -73,4 +75,6 @@ https://geospatial.trimble.com/en/industries/public-safety-and-forensics/crime-s
 * Identifys evidence and who used it
 * Where the evidence came from/bought from
 * Creates a model of the background before the crime was commited
+
+ <img width="200" height="200" alt="app" src="https://github.com/user-attachments/assets/b2c973ec-6c23-41a0-b2ae-8cfe17bcd887" />
 
